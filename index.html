@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quillbrook Community Pantry: free groceries, no referral needed</title>
+  <meta name="description" content="Walk in on Tuesday, Thursday or Saturday and choose your own groceries. Free for anyone in Quillbrook who needs them.">
+  <!-- Fictional organization: keep this sample out of search engines. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f4c3a">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/barlowcondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <aside class="sample-note" aria-label="About this sample"><p>Sample website by Amine Agrib. Quillbrook Community Pantry is a fictional organization.</p></aside>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#main">
+        <svg class="brand-mark" viewBox="0 0 40 48" aria-hidden="true" focusable="false">
+          <rect x="6" y="0" width="28" height="9" rx="2" fill="#c4321f"/>
+          <rect x="2" y="11" width="36" height="37" rx="7" fill="#0f4c3a"/>
+          <path d="M20 41c-9-3-11-12-8-20 7 1 11 5 10 12 2-5 5-7 9-7 0 8-4 14-11 15z" fill="#f4b731"/>
+        </svg>
+        <span>Quillbrook <span class="brand-second">Community Pantry</span></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#visit">Get food</a></li>
+          <li><a href="#volunteer">Volunteer</a></li>
+          <li><a href="#donate">Donate</a></li>
+          <li><a href="#find-us">Find us</a></li>
+          <li><a class="lang" href="fr/index.html" lang="fr" hreflang="fr">Français</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>Free groceries for anyone in Quillbrook who needs them</h1>
+          <p class="lead">Walk in during opening hours and choose your own food. You don’t need a referral, ID or proof of income.</p>
+          <ul class="paths">
+            <li><a class="btn btn-primary" href="#visit">Plan your first visit</a></li>
+            <li><a class="btn" href="#volunteer">Volunteer</a></li>
+            <li><a class="btn" href="#donate">Donate</a></li>
+          </ul>
+        </div>
+
+        <section class="hours" aria-labelledby="hours-title">
+          <h2 id="hours-title" class="hours-title">Opening hours</h2>
+          <!-- To add a closure, put the date in data-closed. The "next opening" label skips it.
+               The notice below the shelves hides itself from its data-until date. -->
+          <ul class="shelves" data-closed="2026-12-24 2026-12-26" data-label-open="Open now" data-label-next="Next opening">
+            <li class="shelf" data-day="2" data-open="10:00" data-close="14:00">
+              <svg class="goods" viewBox="0 0 520 112" aria-hidden="true" focusable="false">
+                <g transform="translate(14 112)"><use href="#g-carrots"/></g>
+                <g transform="translate(152 112)"><use href="#g-cabbage"/></g>
+                <g transform="translate(246 112)"><use href="#g-apple"/></g>
+                <g transform="translate(300 112)"><use href="#g-pear"/></g>
+                <g transform="translate(372 112)"><use href="#g-loaf"/></g>
+              </svg>
+              <p class="board"><span class="tag tag-day">Tuesday</span> <span class="tag">10&nbsp;am to 2&nbsp;pm</span></p>
+            </li>
+            <li class="shelf" data-day="4" data-open="16:00" data-close="19:00">
+              <svg class="goods" viewBox="0 0 520 124" aria-hidden="true" focusable="false">
+                <g transform="translate(16 124)" class="c-tomato"><use href="#g-can"/></g>
+                <g transform="translate(82 124)" class="c-leaf"><use href="#g-can"/></g>
+                <g transform="translate(148 124)" class="c-mustard"><use href="#g-can"/></g>
+                <g transform="translate(228 124)" class="c-plum"><use href="#g-jar"/></g>
+                <g transform="translate(300 124)" class="c-orange"><use href="#g-jar"/></g>
+                <g transform="translate(384 124)"><use href="#g-pasta"/></g>
+                <g transform="translate(466 124)"><use href="#g-oil"/></g>
+              </svg>
+              <p class="board"><span class="tag tag-day">Thursday</span> <span class="tag">4&nbsp;pm to 7&nbsp;pm</span></p>
+            </li>
+            <li class="shelf" data-day="6" data-open="09:00" data-close="12:00">
+              <svg class="goods" viewBox="0 0 520 118" aria-hidden="true" focusable="false">
+                <g transform="translate(14 118)"><use href="#g-rice"/></g>
+                <g transform="translate(124 118)"><use href="#g-milk"/></g>
+                <g transform="translate(188 118)"><use href="#g-milk"/></g>
+                <g transform="translate(264 118)"><use href="#g-eggs"/></g>
+                <g transform="translate(398 118)" class="c-leaf"><use href="#g-jar"/></g>
+                <g transform="translate(466 118)"><use href="#g-apple"/></g>
+              </svg>
+              <p class="board"><span class="tag tag-day">Saturday</span> <span class="tag">9&nbsp;am to noon</span></p>
+            </li>
+          </ul>
+          <p class="closure" data-until="2026-12-29"><strong>Holiday closure:</strong> closed Thursday 24 and Saturday 26&nbsp;December. We reopen on Tuesday 29&nbsp;December.</p>
+        </section>
+      </div>
+    </div>
+
+    <section id="visit" class="band" aria-labelledby="visit-title">
+      <div class="wrap">
+        <h2 id="visit-title">Before your first visit</h2>
+        <div class="answers">
+          <div>
+            <h3>What should I bring?</h3>
+            <p>Bags, if you have some. We’ll ask for your first name and how many people you’re feeding, and nothing else.</p>
+          </div>
+          <div>
+            <h3>How does it work?</h3>
+            <p>It’s set up like a small shop. Take a basket and choose what your household will eat. Halal, vegetarian and gluten-free food have their own shelf.</p>
+          </div>
+          <div>
+            <h3>How often can I come?</h3>
+            <p>Once a week. If you run out before then, call us at <a href="tel:+15555550142">555-555-0142</a> and we’ll find a way.</p>
+          </div>
+          <div>
+            <h3>Can someone pick up for me?</h3>
+            <p>Yes. Send them with your first name and the number of people at home.</p>
+          </div>
+          <div>
+            <h3>What if I can’t get there?</h3>
+            <p>We deliver within 5&nbsp;km on Thursday evenings. Call by noon on Wednesday to get on the list.</p>
+          </div>
+          <div>
+            <h3>Do you have baby food and formula?</h3>
+            <p>Yes, at the front desk, along with diapers. Ask any volunteer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="donate" class="band band-wash" aria-labelledby="donate-title">
+      <div class="wrap donate-grid">
+        <div>
+          <h2 id="donate-title">Donate food</h2>
+          <p>Drop it off whenever we’re open, up to 30&nbsp;minutes before closing. This week we’re short of:</p>
+          <ul class="needs">
+            <li>Peanut butter</li>
+            <li>Canned fish</li>
+            <li>Baby formula</li>
+            <li>Cooking oil</li>
+            <li>Rice</li>
+          </ul>
+          <p class="small">We update this list every Monday.</p>
+        </div>
+        <form class="card" id="donate-form" novalidate>
+          <h2>Donate money</h2>
+          <fieldset>
+            <legend>How often?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="frequency" value="once" checked><span>Once</span></label>
+              <label class="choice"><input type="radio" name="frequency" value="monthly"><span>Every month</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>How much?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="amount" value="25" data-buys="A $25 gift buys a week of fresh vegetables for two households."><span>$25</span></label>
+              <label class="choice"><input type="radio" name="amount" value="50" data-buys="A $50 gift fills the dairy shelf for one opening." checked><span>$50</span></label>
+              <label class="choice"><input type="radio" name="amount" value="100" data-buys="A $100 gift pays for a week of home deliveries."><span>$100</span></label>
+            </div>
+          </fieldset>
+          <p id="buys" class="buys" aria-live="polite">A $50 gift fills the dairy shelf for one opening.</p>
+          <button class="btn btn-primary" type="submit">Continue to payment</button>
+          <p class="form-status" role="status" data-message="This is a sample website, so no payment is taken."></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="volunteer" class="band" aria-labelledby="volunteer-title">
+      <div class="wrap volunteer-grid">
+        <div>
+          <h2 id="volunteer-title">Volunteer</h2>
+          <p>Shifts are two to four hours and you don’t need experience. Someone who knows the job will be with you on your first day.</p>
+          <div class="table-scroll" tabindex="0" role="region" aria-labelledby="shifts-caption">
+            <table>
+              <caption id="shifts-caption">Shifts that need people this month</caption>
+              <thead>
+                <tr><th scope="col">Shift</th><th scope="col">When</th><th scope="col">Places</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Stocking shelves</th><td>Monday, 1&nbsp;pm to 4&nbsp;pm</td><td>3</td></tr>
+                <tr><th scope="row">Front desk</th><td>Thursday, 4&nbsp;pm to 7&nbsp;pm</td><td>2</td></tr>
+                <tr><th scope="row">Delivery driver</th><td>Thursday, 5&nbsp;pm to 7&nbsp;pm</td><td>1</td></tr>
+                <tr><th scope="row">Sorting donations</th><td>Saturday, 8&nbsp;am to noon</td><td>4</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <form class="card" id="volunteer-form" novalidate>
+          <h3>Ask for a shift</h3>
+          <div class="field">
+            <label for="v-name">Your name</label>
+            <input id="v-name" name="name" type="text" autocomplete="name" required data-error="Enter your name.">
+          </div>
+          <div class="field">
+            <label for="v-email">Email</label>
+            <input id="v-email" name="email" type="email" autocomplete="email" required data-error="Enter an email address, like name@example.com.">
+          </div>
+          <div class="field">
+            <label for="v-shift">Shift</label>
+            <select id="v-shift" name="shift">
+              <option>Stocking shelves</option>
+              <option>Front desk</option>
+              <option>Delivery driver</option>
+              <option>Sorting donations</option>
+              <option>I’m not sure yet</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit">Send request</button>
+          <p class="form-status" role="status" data-message="This is a sample website, so nothing was sent."></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="find-us" class="band band-green" aria-labelledby="find-title">
+      <div class="wrap find-grid">
+        <div>
+          <h2 id="find-title">Find us</h2>
+          <address>
+            14 Mill Lane, Quillbrook<br>
+            <a href="tel:+15555550142">555-555-0142</a><br>
+            <a href="mailto:hello@quillbrookpantry.example">hello@quillbrookpantry.example</a>
+          </address>
+        </div>
+        <div>
+          <h3>Getting here</h3>
+          <p>Bus 7 stops outside the library, two minutes’ walk away. There’s free parking behind the building.</p>
+        </div>
+        <div>
+          <h3>Getting in</h3>
+          <p>The entrance on the parking side has no steps. Our doors are 90&nbsp;cm wide, and there’s a chair at the front desk if you need to sit while you wait.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Quillbrook Community Pantry is run by two staff and a rota of local volunteers, in the old bakery on Mill Lane.</p>
+      <p>This site sets no cookies and loads nothing from other companies. If any part of it is hard to use, call us and we’ll help by phone.</p>
+    </div>
+  </footer>
+
+  <!-- Drawings used on the shelves. Decorative only. -->
+  <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <g id="g-can">
+        <rect x="0" y="-82" width="58" height="82" rx="4" fill="#aebcb7"/>
+        <rect x="0" y="-70" width="58" height="58" fill="currentColor"/>
+        <circle cx="29" cy="-41" r="15" fill="#fff4d6"/>
+        <rect x="0" y="-82" width="58" height="5" rx="2.5" fill="#84948e"/>
+        <rect x="0" y="-5" width="58" height="5" rx="2.5" fill="#84948e"/>
+      </g>
+      <g id="g-jar">
+        <rect x="2" y="-86" width="56" height="86" rx="10" fill="#ffffff"/>
+        <path d="M2-62h56v52a10 10 0 0 1-10 10H12A10 10 0 0 1 2-10z" fill="currentColor"/>
+        <rect x="6" y="-100" width="48" height="14" rx="3" fill="#17211c"/>
+        <rect x="12" y="-46" width="36" height="24" rx="2" fill="#fff4d6"/>
+      </g>
+      <g id="g-pasta">
+        <rect x="0" y="-112" width="66" height="112" rx="3" fill="#c4321f"/>
+        <rect x="10" y="-100" width="46" height="9" rx="2" fill="#fff4d6"/>
+        <rect x="10" y="-85" width="28" height="6" rx="2" fill="#fff4d6"/>
+        <rect x="10" y="-68" width="46" height="54" rx="4" fill="#f6dca4"/>
+        <path d="M18-68v54M26-68v54M34-68v54M42-68v54M50-68v54" stroke="#d9a94f" stroke-width="3"/>
+      </g>
+      <g id="g-oil">
+        <path d="M0 0v-62c0-14 12-16 12-30v-14h14v14c0 14 12 16 12 30V0z" fill="#f4b731"/>
+        <rect x="10" y="-118" width="18" height="13" rx="3" fill="#0f4c3a"/>
+        <rect x="4" y="-48" width="30" height="30" rx="2" fill="#fff4d6"/>
+      </g>
+      <g id="g-milk">
+        <path d="M0 0v-76l10-20h36l10 20V0z" fill="#ffffff"/>
+        <path d="M0-76h56l-10-20H10z" fill="#5aa2b5"/>
+        <rect x="8" y="-108" width="40" height="13" rx="2" fill="#3b7f92"/>
+        <path d="M0-34c14-10 30 10 56-6V0H0z" fill="#5aa2b5"/>
+      </g>
+      <g id="g-rice">
+        <path d="M8 0C-3-22 0-66 10-84h74c11 18 13 62 3 84z" fill="#fff4d6"/>
+        <path d="M10-84c6-14 20-6 37-14 17 8 31 0 37 14z" fill="#e0c48c"/>
+        <rect x="20" y="-62" width="54" height="36" rx="2" fill="#0f4c3a"/>
+        <path d="M30-44h34M30-36h22" stroke="#fff4d6" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g id="g-loaf">
+        <path d="M4 0C0 0 0-4 0-8v-24c-6-30 28-34 36-26 12-10 30-10 40 0 14-10 48-2 40 26v24c0 4 0 8-4 8z" fill="#c98b4a"/>
+        <path d="M30-50l10 20M58-54l10 20M86-50l8 18" stroke="#f2d3a0" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <g id="g-apple">
+        <path d="M23-46c10-9 27-2 24 20C45-8 34 2 23-2 12 2 2-8 0-26-3-48 13-55 23-46z" fill="#c4321f"/>
+        <path d="M23-46c0-8 3-13 8-16" stroke="#5b3a1e" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M26-53c6-10 16-9 20-7-4 9-13 11-20 7z" fill="#2f7d4f"/>
+      </g>
+      <g id="g-pear">
+        <path d="M25-76c9 0 12 9 12 18 0 10 13 16 13 33C50-9 39 0 25 0S0-9 0-25c0-17 13-23 13-33 0-9 3-18 12-18z" fill="#b5c94c"/>
+        <path d="M25-74c0-7 2-11 6-14" stroke="#5b3a1e" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </g>
+      <g id="g-cabbage">
+        <circle cx="39" cy="-38" r="38" fill="#6fa95d"/>
+        <path d="M39 0C17-16 15-46 39-72 63-46 61-16 39 0z" fill="#a9d18e"/>
+        <path d="M39-8v-50M39-26c-8-5-13-11-15-20M39-26c8-5 13-11 15-20" stroke="#4b8541" stroke-width="4" stroke-linecap="round" fill="none"/>
+      </g>
+      <g id="g-carrots">
+        <path d="M23-58c-5-12-10-18-13-24M23-58v-32M23-58c5-12 10-18 13-24M61-60c-5-12-10-18-13-24M61-60v-32M61-60c5-12 10-18 13-24M99-58c-5-12-10-18-13-24M99-58v-32M99-58c5-12 10-18 13-24" stroke="#2f7d4f" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path d="M10-30c-2-34 28-34 26 0zM48-32c-2-34 28-34 26 0zM86-30c-2-34 28-34 26 0z" fill="#e77a2b"/>
+        <rect x="0" y="-40" width="122" height="40" rx="3" fill="#d9a45f"/>
+        <path d="M0-27h122M0-13h122" stroke="#b07f3f" stroke-width="3"/>
+      </g>
+      <g id="g-eggs">
+        <g fill="#f3dfc1"><ellipse cx="20" cy="-30" rx="11" ry="15"/><ellipse cx="44" cy="-30" rx="11" ry="15"/><ellipse cx="68" cy="-30" rx="11" ry="15"/><ellipse cx="92" cy="-30" rx="11" ry="15"/></g>
+        <path d="M0-26h112l-6 26H6z" fill="#8fa39c"/>
+        <path d="M8-13h96" stroke="#748880" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </defs>
+  </svg>
+</body>
+</html>
